@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0523/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說大淨法門經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0817.xml
+    old_id: T17n0817
+hash: sha256:72c790b6f58556952aeb53aa5b2522e1e1da5e679f18ca166d981a066a791d49
