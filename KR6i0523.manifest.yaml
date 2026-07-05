@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0523_000.yaml, hash: 'sha256:72c790b6f58556952aeb53aa5b2522e1e1da5e679f18ca166d981a066a791d49'}
-  - {seq: 1, filename: KR6i0523_001.yaml, hash: 'sha256:7f42ebd8b46c6907ccc331a0437692892429f45b2efe826ce0585858c9213eb5'}
+  - {seq: 1, filename: KR6i0523_001.yaml, hash: 'sha256:85f819b6a7dbf506feaa315d787891aea974037d80183612033d92978f18635a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0523_001.markers.yaml, hash: 'sha256:e71c28cb69d52a2b832107dc5bf03b66596c7301beab8bc7c2f9876fd7e57128'}
+  - {seq: 0, role: markers, filename: assets/KR6i0523_000.markers.yaml, hash: 'sha256:96d0515a37cea9af2f732b1ee66a34c32795a6e081af94d8550d585deca5af0b'}
+  - {seq: 1, role: markers, filename: assets/KR6i0523_001.markers.yaml, hash: 'sha256:8a7cce82cc36b625c0868812769deecb80a45e1d7d86ac97b4fa41a719080f1e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說大淨法門經
   type: juan
   level: 1
-hash: sha256:225115ebb6d34d1c897aeca0d05fd97815177f8bfc4dab01df234d04e2ea4906
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:afd516dc583fa57aa054aecdddfda303569c0c22b52df891a1d321ca3261ebae
