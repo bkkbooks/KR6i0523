@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0523/v1
 canonical_location: https://kanripo.org/bkk/KR6i0523/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說大淨法門經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0523_000.yaml, hash: 'sha256:72c790b6f58556952aeb53aa5b2522e1e1da5e679f18ca166d981a066a791d49'}
-  - {seq: 1, filename: KR6i0523_001.yaml, hash: 'sha256:85f819b6a7dbf506feaa315d787891aea974037d80183612033d92978f18635a'}
+  - {seq: 1, filename: KR6i0523_001.yaml, hash: 'sha256:0d92735128298815fbc510e3ad18e7ae758f06ac69ed9524e76b0e2262ac6582'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0523_000.markers.yaml, hash: 'sha256:96d0515a37cea9af2f732b1ee66a34c32795a6e081af94d8550d585deca5af0b'}
-  - {seq: 1, role: markers, filename: assets/KR6i0523_001.markers.yaml, hash: 'sha256:8a7cce82cc36b625c0868812769deecb80a45e1d7d86ac97b4fa41a719080f1e'}
+  - {seq: 1, role: markers, filename: assets/KR6i0523_001.markers.yaml, hash: 'sha256:8574a0254c82deaf2266822e39c1a6586fde57c521403d45dd1673228792cbd4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 佛說大淨法門經
   type: juan
   level: 1
-hash: sha256:afd516dc583fa57aa054aecdddfda303569c0c22b52df891a1d321ca3261ebae
+hash: sha256:d135e89739526b089480f5360fc8b3265a8a6a546041c2f9096e0bf238782103
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
